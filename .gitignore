@@ -1,0 +1,31 @@
+# Environment
+.env
+
+# Composer
+/vendor/
+
+# Writable directory - keep structure, ignore generated content
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/debugbar/*
+!/writable/debugbar/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+
+# User-uploaded content
+/public/uploads/places/*
+!/public/uploads/places/.gitkeep
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# PHPUnit
+/build/
+.phpunit.result.cache
